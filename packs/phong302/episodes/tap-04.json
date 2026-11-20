@@ -1,0 +1,105 @@
+{
+  "_changes": [
+    "2026-11-17 v1 DRAFT (production session, pending the user's OK at gate 1): from the Claude Doc tab 'Kịch bản mùa 1' rev 111, Tập 4 (VO code block, 'Hình chính', 'Thẻ Sổ Mèo – Tháng 8'). Narrator in Northern wording: coi→xem, ba lẻ hai/ba lẻ ba→ba linh hai/ba linh ba, nha→nhé, mấy đồng lẻ/mấy khoản lẻ→mấy khoản lặt vặt, bịch giấy→gói giấy, như vậy→như thế, nhớ giùm→nhớ giúp, tui→tôi, tụi nó→bọn nó, không biết luôn→còn chẳng biết, mấy người→các bạn, vô→vào. Minh's fridge note kept as the doc has it ('ai xài người đó mua': a character's own words). Level-B delivery tags on comment lines (v02, v05, v14).",
+    "2026-11-18 gates 1–3 approved by the user. Grok clip-QA calls hung; clips 01 (retry), 04 (retry) and 10 checked by eye and their .qa.json written by hand. v03 take 2 tried (62 credits) for falling 'Minh thay' / 'của Minh' and reverted (no better). Cut 74.4 s, xAI $2.98, 779 credits."
+  ],
+  "_source": "Claude Doc 'Series Phòng 302', tab 'Kịch bản mùa 1', Tập 4 (rev 111): VO code block, 'Hình chính' list, 'Thẻ Sổ Mèo – Tháng 8'. VO split into one segment per shot.",
+  "episode": 4,
+  "series": "Phòng 302",
+  "title": "Để tao trả trước",
+  "header": "PHÒNG 302 · TẬP 4",
+  "twist_segment": "v06",
+  "voice": {"gap_s": 0.3, "lead_in_s": 0.15},
+
+  "caption_replace": {
+    "Phòng ba linh hai": "Phòng 302",
+    "phòng ba linh ba": "phòng 303",
+    "Ba đứa": "3 đứa",
+    "ba đứa": "3 đứa",
+    "bảy, tám trăm": "700–800 nghìn",
+    "một triệu rưỡi": "1,5 triệu"
+  },
+
+  "segments": [
+    {"id": "v01", "text": "Ba đứa kia tưởng Minh không để ý mấy khoản lặt vặt. Còn Minh thì nhớ... từng gói giấy."},
+    {"id": "v02", "text": "[chuckle] Mèo Cam đây. Xem tiếp <emphasis>Phòng ba linh hai</emphasis> nhé."},
+    {"id": "v03", "text": "Hết giấy vệ sinh, Minh mua. Hết gas, Minh gọi. Bóng đèn cháy, Minh thay. Câu quen của Minh: \"Để tao trả trước.\""},
+    {"id": "v04", "text": "Cuối tháng, Minh ngồi nhớ lại. Tưởng chừng bảy, tám trăm. Lục tin nhắn chuyển khoản... gần một triệu rưỡi."},
+    {"id": "v05", "text": "[giggle] Mọi người đang xem <emphasis>Mèo Cam</emphasis> kể chuyện ở ghép."},
+    {"id": "v06", "text": "Còn ba đứa kia nghĩ gì? Linh nghĩ Minh lương cao, chắc không để ý mấy khoản lặt vặt."},
+    {"id": "v07", "text": "Hà nghĩ Minh thích lo, cứ để Minh lo cho vui. Tuấn thì... còn chẳng biết là có mấy khoản đó."},
+    {"id": "v08", "text": "Không ai gian. Chỉ là khoản lớn thì ai cũng nhớ. Khoản nhỏ thì chỉ người trả mới nhớ."},
+    {"id": "v09", "text": "Mà người trả, càng lâu càng mệt. Minh bắt đầu để ý ai lấy giấy nhiều, ai tắm lâu. Minh ghét mình như thế, mà không dừng được."},
+    {"id": "v10", "text": "[sighs] Người hay trả trước không cần ai cảm ơn. Họ chỉ cần có ai đó... nhớ giúp."},
+    {"id": "v11", "text": "Bên phòng ba linh ba, tôi để ý một chuyện lạ. Đứa nào mua gì, tối đó cũng cầm điện thoại ghi đúng một dòng."},
+    {"id": "v12", "text": "Không ai nhắc ai. Tôi chưa hiểu bọn nó làm gì."},
+    {"id": "v13", "text": "Sáng hôm sau, Minh dán lên tủ lạnh một tờ giấy: \"Từ mai, ai xài người đó mua.\""},
+    {"id": "v14", "text": "Phòng các bạn, ai là <emphasis>\"ngân hàng\"</emphasis> của phòng? [chuckle] Tag người đó vào đây. Tập sau: tờ giấy trên tủ lạnh, và người nấu cơm cho cả phòng."}
+  ],
+
+  "shots": [
+    {"id": "01", "segments": ["v01"], "characters": ["MINH"],
+     "image_prompt": "[STYLE] [MINH] at a convenience store counter, one arm hugging a big pack of toilet paper and a small box of light bulbs against his chest, the other hand holding his phone out over the card reader to pay, patient flat expression, no text on screen",
+     "motion": "Minh waits at the counter and shifts the pack a little higher; the pack and the phone stay in his hands; camera static",
+     "tags": [{"text": "3 ĐỨA KIA: \"MINH ĐÂU CÓ ĐỂ Ý\"", "at": "Ba đứa kia"},
+              {"text": "MINH: NHỚ TỪNG GÓI GIẤY", "at": "Còn Minh"}]},
+
+    {"id": "02", "segments": ["v02"], "source_clip": "episodes/tap-01/work/clips/02_1868c0352d.mp4",
+     "tag": "MÈO CAM · PHÒNG 302"},
+
+    {"id": "03", "segments": ["v03"], "characters": ["MINH"],
+     "image_prompt": "[STYLE] [MINH] standing on a small plastic stool in a tiny bathroom, both hands raised holding a new light bulb up to the ceiling socket, focused face",
+     "motion": "Minh holds the bulb up to the socket with both hands and looks at it closely; the bulb stays in his hands; camera static",
+     "tags": [{"text": "Hết giấy · hết gas · cháy bóng đèn → Minh", "at": "Hết giấy"},
+              {"text": "MINH: \"ĐỂ TAO TRẢ TRƯỚC\"", "at": "Câu quen"}]},
+
+    {"id": "04", "segments": ["v04"], "characters": ["MINH"],
+     "image_prompt": "[STYLE] [MINH] on the sofa at night holding his phone in both hands, the phone glowing on his face, eyebrows rising in surprise, no text on screen",
+     "motion": "Minh looks at the phone and his eyebrows rise slowly; the phone stays in both hands; camera static",
+     "popups": [{"text": "TƯỞNG: 700–800 NGHÌN", "color": "violet", "at": "Tưởng chừng", "slot": 0},
+                {"text": "THẬT: GẦN 1.500.000Đ", "color": "red", "at": "gần một triệu rưỡi", "slot": 1}]},
+
+    {"id": "05", "segments": ["v05"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": 0,
+     "tag": "Mèo Cam kể chuyện ở ghép"},
+
+    {"id": "06", "segments": ["v06", "v07"], "characters": ["LINH", "HA", "TUAN", "MINH"],
+     "image_prompt": "[STYLE] the shared living room in the evening: in the foreground [LINH], [HA] and [TUAN] relax on the sofa and the floor, chatting and laughing, unaware; in the background by the door [MINH] stands holding two shopping bags, quiet face; all four are adults",
+     "motion": "The three in the foreground laugh and chat; Minh blinks and looks at them; the bags stay in his hands; camera static",
+     "tags": [{"text": "LINH: \"Minh lương cao mà\"", "at": "Linh nghĩ"},
+              {"text": "HÀ: \"Minh thích lo\"", "at": "Hà nghĩ"},
+              {"text": "TUẤN: không biết có mấy khoản đó", "at": "Tuấn thì"}]},
+
+    {"id": "07", "segments": ["v08"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": "end",
+     "popups": [{"text": "KHOẢN LỚN: AI CŨNG NHỚ", "color": "violet", "at": "khoản lớn", "slot": 0},
+                {"text": "KHOẢN NHỎ: CHỈ NGƯỜI TRẢ NHỚ", "color": "red", "at": "Khoản nhỏ", "slot": 1}]},
+
+    {"id": "08", "segments": ["v09"], "characters": ["MINH"],
+     "image_prompt": "[STYLE] [MINH] in the bathroom doorway glancing sideways at a nearly empty toilet paper roll on the wall holder, arms at his sides, ashamed uneasy face",
+     "motion": "Minh glances at the roll, then looks away and lowers his eyes; his arms stay at his sides; camera static",
+     "tag": "Minh ghét mình như thế", "tag_at": "Minh ghét"},
+
+    {"id": "09", "segments": ["v10"], "source_clip": "episodes/tap-01/work/clips/03_ccbe9ddab2.mp4", "clip_from": 3.0,
+     "tag": "Chỉ cần có ai đó nhớ giúp", "tag_at": "Họ chỉ cần"},
+
+    {"id": "10", "segments": ["v11", "v12"], "characters": ["MEO"],
+     "image_prompt": "[STYLE] [MEO] sitting on the corridor windowsill seen from behind, looking across at the open door of the neighboring room; inside, four young Vietnamese roommates sit on the floor, each holding a phone in both hands and looking at it, soft mysterious warm light from the room, no text on screen",
+     "motion": "The cat tilts its head slowly; the four in the room look at their phones; the warm light glows softly; camera static",
+     "tag": "PHÒNG 303", "tag_at": "Bên phòng",
+     "popups": [{"text": "MUA GÌ → GHI ĐÚNG 1 DÒNG", "color": "violet", "at": "ghi đúng một dòng", "slot": 0}]},
+
+    {"id": "11", "segments": ["v13"], "animate": "still",
+     "image_prompt": "[STYLE] close-up of a blank white paper note taped on a pale fridge door with two strips of tape, morning light, no writing on the note",
+     "motion": "still image, slow push-in (no AI video)",
+     "popups": [{"text": "\"TỪ MAI, AI XÀI NGƯỜI ĐÓ MUA.\"", "color": "red", "at": "Từ mai", "slot": 0}]},
+
+    {"id": "12", "type": "card", "card": "so_meo", "card_style": "stacked", "duration": 4.0,
+     "card_title": "Sổ Mèo – Tháng 8",
+     "card_rows": [["Trong đầu Minh", "\"Tháng này gần 1.500.000đ\"", "red"],
+                   ["Trong đầu 3 đứa kia", "\"Minh có để ý đâu\"", "violet"],
+                   ["Trong sổ tím", "(trống)", "ink"],
+                   ["Minh vẫn chờ", "2.000.000đ + lặt vặt", "red"]]},
+
+    {"id": "13", "segments": ["v14"], "source_clip": "episodes/tap-01/work/clips/14_cd85bd2dc3.mp4",
+     "tag": "TẬP 5: \"BILL TUI GỬI TRONG NHÓM RỒI MÀ\"", "tag_at": "Tập sau"}
+  ]
+}

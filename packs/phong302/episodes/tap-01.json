@@ -1,0 +1,366 @@
+{
+  "_changes": [
+    "2026-11-13 v1: doc §4 original script ('Ngày dọn vô'); motions of shots 02, 03, 07, 09 fixed after clip QA.",
+    "2026-11-13 v2: revised script (hook 1:07 sáng, Phòng 303). Script kept as episodes/tap-01.v2-1h07.json, cut as out/tap-01_kich-ban-cu-1h07.mp4.",
+    "2026-11-13 v3: script rewritten as 'Quên chứ đâu có quỵt' (emotion-first), approved by the user and accepted in doc §4 rev 193. 17 shots: 4 new (01, 09, 11, 13), the rest reuse QA-passed clips from v1/v2 (clip_library.json). Shot 11 motion keeps the phone in his other hand (doc: 'rubs his face with one hand').",
+    "2026-11-14 v4 (user choice by ear, accent test tests/out/voice/accent/): narrator in Northern Vietnamese wording (tui→tôi, vô→vào, coi→xem, nha→nhé, mấy người→mọi người/các bạn, ba lẻ→ba linh, trễ→chậm, xài→dùng) in v02, v03, v04, v10, v11, v13, v14, v16; on-screen tags of shots 03 (Linh), 04, 11, 17 (Tập 2 title) changed to match. Previous version kept as episodes/tap-01.v3-giong-nam.json. Doc §2/§4 still say Southern: to be updated by the main session. Takes 2 of v01, v05, v09: STT heard 'Minh' as 'mình' in the first read (tests/out/voice/accent/check_final.py).",
+    "2026-11-14 v5 (user OK): Adam misreads level tones (đinh→đình, Minh→mình, Cuốn→quên) and re-takes did not fix v01. Light wording: v01 'Minh thì đinh ninh… là Minh quên rồi', v14 'Quyển sổ tím'; re-takes of v07, v08, v11. keep_audio pins v02, v13, v15 to their current reads (their neighbours' text changed). Previous: episodes/tap-01.v4-truoc-sua-thanh.json.",
+    "2026-11-15 v6 (user choice): narrator = xAI helios read converted to Adam's timbre (bible voice.provider 'sts'); keep_audio pins removed (they pointed at Eleven v4 reads); user asked for faster speech: sts tempo 1.1 on top of helios speed 1.1.",
+    "2026-11-15 v7 (user choice, level B 'nhẹ' for a Gen Z audience): xAI delivery tags on the narrator's comment lines only (v02, v04, v10, v14, v16): [chuckle] [giggle] [pause] <emphasis>. Tags change delivery, not words; captions strip them. Story and twist lines stay neutral.",
+    "2026-11-16 v8 (user OK): the v7 voice was converted while ElevenLabs was on the free plan (no commercial license; upgrading does not cover old output). Same helios source reads converted to Adam again on the paid plan: sts_render 'paid' (new file names, old conversions kept). Gate 3 re-opened. Old cut: episodes/tap-01/out/cu-giong-goi-mien-phi/ (do not post). Previous JSON: episodes/tap-01.v7-giong-goi-mien-phi.json."
+  ],
+  "_source": "Claude Doc 'Series Phòng 302', section 4, rev 193: VO code block and the 17-row shot table. VO split into one segment per shot.",
+  "episode": 1,
+  "series": "Phòng 302",
+  "title": "Quên chứ đâu có quỵt",
+  "header": "PHÒNG 302 · TẬP 1",
+  "twist_segment": "v11",
+  "voice": {
+    "gap_s": 0.3,
+    "lead_in_s": 0.15,
+    "xai": {
+      "speed": 1.05
+    }
+  },
+  "sts_render": "paid",
+  "caption_replace": {
+    "hai mươi bảy": "27",
+    "sáu năm": "6 năm",
+    "hai triệu": "2 triệu",
+    "Mùng một tháng sáu": "Mùng 1 tháng 6",
+    "bốn đứa": "4 đứa",
+    "phòng ba linh hai": "phòng 302",
+    "Phòng ba linh ba": "Phòng 303",
+    "Một tháng, hai tháng": "1 tháng, 2 tháng",
+    "chậm hai tháng": "chậm 2 tháng",
+    "Chín tháng sau": "9 tháng sau",
+    "một giờ sáng": "1 giờ sáng"
+  },
+  "segments": [
+    {
+      "id": "v01",
+      "text": "Minh thì đinh ninh Tuấn quỵt mình hai triệu. Còn Tuấn thì đinh ninh... là Minh quên rồi."
+    },
+    {
+      "id": "v02",
+      "text": "[chuckles] Tôi là Mèo Cam. Tôi nằm trên cái cửa sổ này <emphasis>sáu năm</emphasis> rồi, xem hai mươi bảy phòng ghép dọn vào rồi dọn ra. Phòng nào tan cũng bắt đầu bằng đúng một câu: [pause] \"Ừ, không sao.\""
+    },
+    {
+      "id": "v03",
+      "text": "Mùng một tháng sáu, bốn đứa bạn thân dọn vào phòng ba linh hai."
+    },
+    {
+      "id": "v04",
+      "text": "Phòng ba linh ba bên cạnh cũng bốn đứa, dọn vào cùng ngày. [pause] <emphasis>Nhớ phòng đó nhé.</emphasis>"
+    },
+    {
+      "id": "v05",
+      "take": 2,
+      "text": "Minh ứng tiền cọc cho cả phòng."
+    },
+    {
+      "id": "v06",
+      "text": "Tuấn còn thiếu hai triệu, hẹn có lương thực tập là gửi."
+    },
+    {
+      "id": "v07",
+      "take": 2,
+      "text": "Minh nói: \"Ừ, không sao.\""
+    },
+    {
+      "id": "v08",
+      "take": 2,
+      "text": "Một tháng, hai tháng, Minh không nhắc. Nhắc thì sợ bị nói: bạn bè mà tính toán."
+    },
+    {
+      "id": "v09",
+      "take": 2,
+      "text": "Rồi hôm Tuấn mang đôi giày mới về... Minh nhìn đôi giày, chỉ thấy hai triệu."
+    },
+    {
+      "id": "v10",
+      "take": 2,
+      "text": "[giggle] Mọi người đang xem <emphasis>Mèo Cam</emphasis> kể chuyện ở ghép."
+    },
+    {
+      "id": "v11",
+      "take": 2,
+      "text": "Còn đây là phần Minh không thấy. Lương thực tập của Tuấn chậm hai tháng. Đôi giày là mẹ gửi tiền mua để đi phỏng vấn. Tuấn nhớ hai triệu đó, mà càng để lâu càng ngại mở miệng."
+    },
+    {
+      "id": "v12",
+      "text": "Còn câu \"Ừ, không sao\" của Minh... Tuấn tưởng là thật."
+    },
+    {
+      "id": "v13",
+      "text": "[sighs] Hai mươi bảy phòng, tôi chưa thấy đứa nào cố tình quỵt bạn cùng phòng. Chỉ có đứa quên, và đứa ngại nhắc. Quên không phải là quỵt. Mà không nhắc... cũng không phải là không để bụng."
+    },
+    {
+      "id": "v14",
+      "text": "Quyển sổ tím Hà dán trên tủ lạnh, chi gì cũng ghi vào. Riêng hai triệu này, không ai ghi. Vì ghi ra... [chuckle] nghe như đòi."
+    },
+    {
+      "id": "v15",
+      "take": 2,
+      "text": "Chín tháng sau, chính hai triệu này làm một đứa rời nhóm chat lúc một giờ sáng."
+    },
+    {
+      "id": "v16",
+      "text": "Phòng các bạn có ai đang nợ ai mà không ai dám nhắc không? [chuckle] Tag nhẹ người đó vào đây. Tập sau: hoá đơn điện đầu tiên, và câu <emphasis>\"tôi có dùng gì đâu\"</emphasis>."
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "segments": [
+        "v01"
+      ],
+      "characters": [
+        "MINH",
+        "TUAN"
+      ],
+      "image_prompt": "[STYLE] split composition: left half [MINH] on a sofa, arms crossed, frowning sideways; right half [TUAN] in his room grinning and waving, unaware",
+      "motion": "Minh narrows his eyes, Tuấn waves happily",
+      "tags": [
+        {
+          "text": "MINH: \"NÓ QUỴT MÌNH 2 TRIỆU\"",
+          "at": "Minh thì đinh ninh"
+        },
+        {
+          "text": "TUẤN: \"CHẮC MINH QUÊN RỒI\"",
+          "at": "Còn Tuấn"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "segments": [
+        "v02"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/02_1868c0352d.mp4",
+      "tags": [
+        {
+          "text": "MÈO CAM · 6 năm · 27 phòng ghép",
+          "at": "Mèo Cam"
+        },
+        {
+          "text": "\"Ừ, không sao.\"",
+          "at": "Phòng nào tan"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "segments": [
+        "v03"
+      ],
+      "montage": [
+        {
+          "source_clip": "episodes/tap-01/work/clips/03_ccbe9ddab2.mp4",
+          "clip_from": 0.3,
+          "tag": "MINH \"để tao trả trước\""
+        },
+        {
+          "source_clip": "episodes/tap-01/work/clips/04_d4524105d5.mp4",
+          "clip_from": 0.3,
+          "tag": "LINH \"tôi có dùng gì đâu\""
+        },
+        {
+          "source_clip": "episodes/tap-01/work/clips/05_c173391e46.mp4",
+          "clip_from": 0.5,
+          "tag": "HÀ \"bill tui gửi trong nhóm rồi mà\""
+        },
+        {
+          "source_clip": "episodes/tap-01/work/clips/06_8590de80e5.mp4",
+          "clip_from": 0.5,
+          "tag": "TUẤN \"khỏi tính tao nha\""
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "segments": [
+        "v04"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/02b_still_92a2d43b40.mp4",
+      "tag": "302 · 303 – CÙNG DỌN VÀO 1/6"
+    },
+    {
+      "id": "05",
+      "segments": [
+        "v05"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/08_e5dc9a5f76.mp4",
+      "tag": "Minh ứng tiền cọc cả phòng"
+    },
+    {
+      "id": "06",
+      "segments": [
+        "v06"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/09_0d2520ff05.mp4",
+      "popups": [
+        {
+          "text": "Tuấn còn thiếu 2.000.000đ",
+          "color": "red",
+          "at": "thiếu",
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "segments": [
+        "v07"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/03_ccbe9ddab2.mp4",
+      "clip_from": 3.0,
+      "tag": "\"Ừ, không sao.\"",
+      "tag_at": "Ừ"
+    },
+    {
+      "id": "08",
+      "segments": [
+        "v08"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/11_6310dc784b.mp4",
+      "tag": "1 tháng · 2 tháng · không ai nhắc"
+    },
+    {
+      "id": "09",
+      "segments": [
+        "v09"
+      ],
+      "characters": [
+        "TUAN",
+        "MINH"
+      ],
+      "image_prompt": "[STYLE] [TUAN] in the doorway happily holding up a pair of new white sneakers, [MINH] on the sofa in the foreground, flat expression, eyes fixed on the shoes. Only Tuấn holds the shoes; Minh's hands rest empty on his knees",
+      "image_fix": "Change only the pair of sneakers held in Tuấn's hands: make them plain white with no logo, stripe, swoosh or brand mark. Minh's own shoes on his feet stay orange exactly as before. Keep everything else exactly the same: same people, poses, faces, room, colors and flat 2D style.",
+      "motion": "Tuấn lifts the shoes proudly, Minh's eyes follow them",
+      "popups": [
+        {
+          "text": "ĐÔI GIÀY MỚI = 2 TRIỆU CỦA MÌNH?",
+          "color": "red",
+          "at": "Minh nhìn",
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "segments": [
+        "v10"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4",
+      "clip_from": 0,
+      "tag": "Mèo Cam kể chuyện ở ghép"
+    },
+    {
+      "id": "11",
+      "segments": [
+        "v11"
+      ],
+      "characters": [
+        "TUAN"
+      ],
+      "image_prompt": "[STYLE] [TUAN] sitting on his bed at night, a phone glowing in his hand, an open shoebox beside him, worried face, no text on screen",
+      "motion": "He stares at the phone and sighs, then rubs his face with his free hand; the phone stays in his other hand",
+      "tags": [
+        {
+          "text": "Lương thực tập: chậm 2 tháng",
+          "at": "Lương thực tập"
+        },
+        {
+          "text": "Giày: mẹ gửi tiền đi phỏng vấn",
+          "at": "Đôi giày là"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "segments": [
+        "v12"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/13_baf25e5390.mp4",
+      "tag": "\"Ừ, không sao\" → Tuấn tưởng là thật"
+    },
+    {
+      "id": "13",
+      "segments": [
+        "v13"
+      ],
+      "characters": [
+        "MINH",
+        "TUAN"
+      ],
+      "image_prompt": "[STYLE] full-frame cutaway of two small bedrooms at night stacked one above the other, separated by a thin floor, filling the whole vertical frame edge to edge: [MINH] awake in bed in the upper room, [TUAN] awake in bed in the lower room, both staring at the ceiling, a ceiling fan in each room",
+      "motion": "Both blink slowly, a ceiling fan turns in each room",
+      "popups": [
+        {
+          "text": "QUÊN ≠ QUỴT",
+          "color": "violet",
+          "at": "Quên không phải",
+          "slot": 0
+        },
+        {
+          "text": "KHÔNG NHẮC ≠ KHÔNG ĐỂ BỤNG",
+          "color": "red",
+          "at": "Mà không nhắc",
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "segments": [
+        "v14"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/10_facb41c9fc.mp4",
+      "tag": "Chi gì cũng ghi... trừ 2 triệu này"
+    },
+    {
+      "id": "15",
+      "segments": [
+        "v15"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4",
+      "clip_from": "end",
+      "tag": "9 THÁNG SAU · 1:07 SÁNG"
+    },
+    {
+      "id": "16",
+      "type": "card",
+      "card": "so_meo",
+      "card_style": "stacked",
+      "duration": 4.0,
+      "card_title": "Sổ Mèo – Tháng 6",
+      "card_rows": [
+        [
+          "Trong đầu Minh",
+          "Tuấn nợ 2.000.000đ",
+          "red"
+        ],
+        [
+          "Trong đầu Tuấn",
+          "\"Minh nói không sao mà\"",
+          "violet"
+        ],
+        [
+          "Trong sổ tím",
+          "(trống)",
+          "ink"
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "segments": [
+        "v16"
+      ],
+      "source_clip": "episodes/tap-01/work/clips/14_cd85bd2dc3.mp4",
+      "tag": "TẬP 2: \"TÔI CÓ DÙNG GÌ ĐÂU?\"",
+      "tag_at": "Tập sau"
+    }
+  ]
+}

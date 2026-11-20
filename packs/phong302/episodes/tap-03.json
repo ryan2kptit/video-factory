@@ -1,0 +1,103 @@
+{
+  "_changes": [
+    "2026-11-17 v1 DRAFT (production session, pending the user's OK at gate 1): from the Claude Doc tab 'Kịch bản mùa 1' rev 111, Tập 3 (VO code block, 'Hình chính', 'Thẻ Sổ Mèo – Tháng 7'). Narrator in Northern wording (season rule since 2026-11-14): coi→xem, ba lẻ hai→ba linh hai, nha→nhé, tới→đến, mấy phòng tui→những phòng tôi, tụi nó→bọn nó, cũng vậy→cũng thế, ai ăn nấy chịu→ai ăn người đấy chịu, mấy người→các bạn, tính sao→tính thế nào. Tuấn's line 'khỏi tính tao nhé' as decided at Ep2 gate 1. Level-B delivery tags on comment lines (v02, v06, v15). [ME_TUAN] has no bible token yet: described inline in shot 06 (background only, no reference sheet).",
+    "2026-11-18 gates 1–3 approved by the user. Gate 2: picks 06→c0 (tired face) and 07→c1 (worried face) via overrides.json. Shot 11 clip still flagged by QA (slight camera drift), kept. Cut 75.0 s, xAI $3.33 + one moderated image ($0.13, not in ledger), 721 credits."
+  ],
+  "_source": "Claude Doc 'Series Phòng 302', tab 'Kịch bản mùa 1', Tập 3 (rev 111): VO code block, 'Hình chính' list, 'Thẻ Sổ Mèo – Tháng 7'. VO split into one segment per shot.",
+  "episode": 3,
+  "series": "Phòng 302",
+  "title": "Khỏi tính tao nhé",
+  "header": "PHÒNG 302 · TẬP 3",
+  "twist_segment": "v07",
+  "voice": {"gap_s": 0.3, "lead_in_s": 0.15},
+
+  "caption_replace": {
+    "Phòng ba linh hai": "Phòng 302",
+    "mười ngày": "10 ngày",
+    "ba triệu": "3 triệu",
+    "bốn phần": "4 phần",
+    "bốn lần": "4 lần"
+  },
+
+  "segments": [
+    {"id": "v01", "text": "Tuấn xin bớt tiền vì vắng mười ngày. Cả phòng nghĩ: Tuấn tính toán. Không ai hỏi Tuấn... còn bao nhiêu tiền."},
+    {"id": "v02", "text": "[chuckle] Mèo Cam đây. Xem tiếp <emphasis>Phòng ba linh hai</emphasis> nhé."},
+    {"id": "v03", "text": "Tin nhắn đó nằm trong nhóm cả buổi, không ai trả lời."},
+    {"id": "v04", "text": "Đến tối Minh nhắn: \"Tiền nhà thì vẫn phải đóng chứ mày.\" Đúng. Mà đọc lên... nghe như bị mắng."},
+    {"id": "v05", "text": "Hà thì đã đi chợ trước cả tuần, bốn phần. Giờ phần của Tuấn, ai ăn?"},
+    {"id": "v06", "text": "[giggle] Mọi người đang xem <emphasis>Mèo Cam</emphasis> kể chuyện ở ghép."},
+    {"id": "v07", "text": "Còn đây là phần không ai thấy. Mỗi tháng mẹ gửi Tuấn ba triệu."},
+    {"id": "v08", "text": "Trừ tiền nhà, tiền điện, còn lại không đủ ăn cho hết tháng. Tuấn không keo. Tuấn đếm từng đồng, vì không có đồng nào dư."},
+    {"id": "v09", "text": "Câu \"khỏi tính tao nhé\", Tuấn sửa bốn lần mới dám gửi."},
+    {"id": "v10", "text": "[sighs] Người xin bớt chưa chắc là người tính toán. Có khi đó là người không có dư... để khỏi tính."},
+    {"id": "v11", "text": "Những phòng tôi thấy êm, bọn nó nói trước từ đầu: tiền giữ chỗ thì ai cũng đóng, ở hay vắng cũng thế."},
+    {"id": "v12", "text": "Tiền ăn thì ai ăn người đấy chịu. Nói trước một lần, để không ai phải xin."},
+    {"id": "v13", "text": "Phòng ba linh hai thì không ai nói gì. Tuấn vẫn đóng đủ. Không ai ghi Tuấn vắng ngày nào."},
+    {"id": "v14", "text": "Tối đó Minh mua thêm bình gas... cũng không ai ghi, kể cả Minh."},
+    {"id": "v15", "text": "Đi vắng mà vẫn phải trả tiền, phòng các bạn tính thế nào? [chuckle] Comment đi. Tập sau: người lúc nào cũng <emphasis>\"để tao trả trước\"</emphasis>."}
+  ],
+
+  "shots": [
+    {"id": "01", "segments": ["v01"], "characters": ["TUAN"],
+     "image_prompt": "[STYLE] [TUAN] sitting by the window of a long-distance bus at dusk, holding his phone in his lap with both hands, looking out the window with a quiet tired face, orange sunset light, no text on screen",
+     "motion": "Tuấn keeps looking out of the window and blinks slowly; the sunset light shifts across his face; the phone stays in his hands; camera static",
+     "tags": [{"text": "CẢ PHÒNG: \"TUẤN TÍNH TOÁN\"", "at": "Cả phòng"},
+              {"text": "Không ai hỏi: còn bao nhiêu tiền?", "at": "Không ai hỏi"}]},
+
+    {"id": "02", "segments": ["v02"], "source_clip": "episodes/tap-01/work/clips/02_1868c0352d.mp4",
+     "tag": "MÈO CAM · PHÒNG 302"},
+
+    {"id": "03", "segments": ["v03", "v04"], "characters": ["MINH", "HA", "LINH"],
+     "image_prompt": "[STYLE] full-frame cutaway of three small dark bedrooms stacked one above another, filling the whole vertical frame edge to edge; in each room one person sits on a bed lit by the glow of a phone held in both hands: top room [MINH], middle room [HA], bottom room [LINH]; all three are adults; no text on screen",
+     "motion": "Each of them looks at the phone and blinks; the phones stay in their hands; the phone glow flickers softly; camera static",
+     "tags": [{"text": "Cả buổi · không ai trả lời", "at": "Tin nhắn đó"}],
+     "popups": [{"text": "MINH: \"TIỀN NHÀ VẪN PHẢI ĐÓNG\"", "color": "red", "at": "Đến tối", "slot": 0}]},
+
+    {"id": "04", "segments": ["v05"], "characters": ["HA"],
+     "image_prompt": "[STYLE] [HA] standing in the small kitchen holding four full grocery bags, two in each hand, looking down at them with a doubtful face",
+     "motion": "Hà looks from one bag to the other and sighs; the bags stay in her hands; camera static",
+     "popups": [{"text": "HÀ ĐÃ ĐI CHỢ: 4 PHẦN", "color": "violet", "at": "bốn phần", "slot": 0}]},
+
+    {"id": "05", "segments": ["v06"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": 0,
+     "tag": "Mèo Cam kể chuyện ở ghép"},
+
+    {"id": "06", "segments": ["v07", "v08"], "characters": ["TUAN"],
+     "image_prompt": "[STYLE] warm evening in a simple countryside house: [TUAN] sitting at a wooden table holding a few banknotes in both hands, looking at them with a tired face, no readable numbers; in the background his mother, a Vietnamese woman in her late 40s in a simple floral blouse with her hair tied back and a warm tired face, cooks at a wood stove",
+     "motion": "Tuấn looks at the banknotes in his hands and lets out a slow breath; his mother stirs the pot in the background; steam rises; camera static",
+     "popups": [{"text": "MẸ GỬI: 3.000.000Đ / THÁNG", "color": "violet", "at": "mẹ gửi", "slot": 0}],
+     "tags": [{"text": "Không keo · không có đồng nào dư", "at": "Tuấn không keo"}]},
+
+    {"id": "07", "segments": ["v09"], "characters": ["TUAN"],
+     "image_prompt": "[STYLE] close-up of [TUAN] holding a glowing phone in both hands, his thumbs resting above the screen, a hesitant worried face lit by the phone, no text on screen",
+     "motion": "Tuấn hesitates, looks at the screen and swallows; the phone stays in both hands; camera static",
+     "tags": [{"text": "TUẤN: \"Khỏi tính tao nhé\"", "at": "Câu"},
+              {"text": "Sửa 4 lần mới dám gửi", "at": "Tuấn sửa"}]},
+
+    {"id": "08", "segments": ["v10"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": "end",
+     "popups": [{"text": "XIN BỚT ≠ TÍNH TOÁN", "color": "violet", "at": "Người xin bớt", "slot": 0},
+                {"text": "CÓ KHI LÀ KHÔNG CÓ DƯ", "color": "red", "at": "Có khi", "slot": 1}]},
+
+    {"id": "09", "segments": ["v11", "v12"], "source_clip": "episodes/tap-01/work/clips/02b_still_92a2d43b40.mp4",
+     "popups": [{"text": "TIỀN GIỮ CHỖ: AI CŨNG ĐÓNG", "color": "violet", "at": "tiền giữ chỗ", "slot": 0},
+                {"text": "TIỀN ĂN: AI ĂN NGƯỜI ĐẤY CHỊU", "color": "orange", "at": "Tiền ăn", "slot": 1}],
+     "tag": "Nói trước một lần", "tag_at": "Nói trước"},
+
+    {"id": "10", "segments": ["v13"], "reuse": "03",
+     "tag": "Không ai nói gì · Tuấn vẫn đóng đủ", "tag_at": "Phòng ba linh hai"},
+
+    {"id": "11", "segments": ["v14"], "characters": ["MINH"],
+     "image_prompt": "[STYLE] [MINH] at night carrying a blue gas cylinder with both hands into the small kitchen, a dim kitchen light, tired face",
+     "motion": "Minh steps forward slowly holding the gas cylinder with both hands; the cylinder stays in his hands; camera static",
+     "popups": [{"text": "BÌNH GAS: KHÔNG AI GHI", "color": "red", "at": "cũng không ai ghi", "slot": 0}]},
+
+    {"id": "12", "type": "card", "card": "so_meo", "card_style": "stacked", "duration": 4.0,
+     "card_title": "Sổ Mèo – Tháng 7",
+     "card_rows": [["Trong đầu cả phòng", "\"Tuấn tính toán\"", "red"],
+                   ["Trong đầu Tuấn", "\"3.000.000đ một tháng, sao đủ\"", "violet"],
+                   ["Trong sổ tím", "(trống)", "ink"],
+                   ["Minh vẫn chờ", "2.000.000đ", "red"]]},
+
+    {"id": "13", "segments": ["v15"], "source_clip": "episodes/tap-01/work/clips/14_cd85bd2dc3.mp4",
+     "tag": "TẬP 4: \"ĐỂ TAO TRẢ TRƯỚC\"", "tag_at": "Tập sau"}
+  ]
+}

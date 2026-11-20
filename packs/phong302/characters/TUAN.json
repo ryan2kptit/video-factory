@@ -1,0 +1,28 @@
+{
+  "source": "TUAN_1ff2419a0e_c0.png",
+  "scores": {
+    "candidates": [
+      {
+        "index": 0,
+        "match": 8,
+        "consistency": 8,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Green tee, backwards black cap, grey pack, and grin match; reads a bit young. Colors hold, but arms switch from pockets to sides. Clean flat turnaround, no text.",
+        "total": 50
+      },
+      {
+        "index": 1,
+        "match": 8,
+        "consistency": 8,
+        "style": 9,
+        "usable": 8,
+        "stray_text": false,
+        "notes": "Same wardrobe and grin; backpack reads clearly. Black pants skip the violet accent. Pose is steadier, but anger sparks clutter one head. No text.",
+        "total": 49
+      }
+    ],
+    "best": 0
+  }
+}

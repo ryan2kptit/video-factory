@@ -1,0 +1,28 @@
+{
+  "source": "CO_SAU_5bbb86c396_c1.png",
+  "scores": {
+    "candidates": [
+      {
+        "index": 0,
+        "match": 8,
+        "consistency": 9,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Key traits present, but the floral top is cropped short rather than a full ao ba ba; turnaround and expressions stay consistent.",
+        "total": 52
+      },
+      {
+        "index": 1,
+        "match": 9,
+        "consistency": 9,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Longer side-slit floral tunic reads as an ao ba ba; bun, chain glasses, and views stay consistent in flat vector.",
+        "total": 54
+      }
+    ],
+    "best": 1
+  }
+}

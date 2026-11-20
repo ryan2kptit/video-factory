@@ -1,0 +1,64 @@
+{
+  "id": "_template",
+  "_how": "Copy with `vf new-pack <name>`. Every key you leave out falls back to vfactory/defaults.json. Fill: channel, tokens (STYLE + one per character), voice, look (colours, fonts), cards, publish. Then write episodes/tap-01.json and run `vf run packs/<name>/episodes/tap-01.json --mock`.",
+
+  "channel": {
+    "name": "Tên kênh",
+    "handle": "@ten.kenh",
+    "series": "Tên series",
+    "language": "vi",
+    "header_template": "TÊN SERIES · TẬP {episode}"
+  },
+
+  "tokens": {
+    "STYLE": "Flat 2D vector illustration, clean outlines, warm palette, vertical 9:16 composition, no text, no letters, no watermark.",
+    "HERO": "a young Vietnamese woman, short black hair, yellow raincoat"
+  },
+  "token_addenda": {},
+
+  "voice": {
+    "language": "vi",
+    "gap_s": 0.3,
+    "lead_in_s": 0.2,
+    "tts": {"provider": "xai", "voice": "helios", "speed": 1.0, "tag_map": {}},
+    "convert": null,
+    "tempo": 1.0,
+    "dialect": {"name": "", "avoid": {}}
+  },
+
+  "image": {"provider": "xai", "model": "grok-imagine-image-2.0", "candidates": 2},
+  "video": {"provider": "xai", "model": "grok-imagine-video-1.5-lite", "resolution": "720p"},
+
+  "look": {
+    "colors": {"cream": "#FFF8EC", "violet": "#2F6BFF", "orange": "#FFB020", "red": "#E5484D", "ink": "#111114", "white": "#FFFFFF"},
+    "accent": "violet",
+    "fonts": {"caption": "BeVietnamPro-Bold.ttf", "number": "BeVietnamPro-ExtraBold.ttf", "label": "BeVietnamPro-ExtraBold.ttf",
+              "small": "BeVietnamPro-SemiBold.ttf"}
+  },
+
+  "captions": {"max_chars": 28, "max_words": 7, "replace": {}},
+
+  "cards": {
+    "ledger": {"renderer": "ledger", "footer": ""},
+    "end": {"renderer": "end"}
+  },
+
+  "qa": {"style_desc": "flat 2D animated series", "final": {"duration_s": [15, 180]}},
+
+  "budget": {"max_usd": 6.0, "max_credits": null},
+
+  "writer": {"premise": "", "rules": [], "max_segments": 12},
+
+  "publish": {
+    "provider": "tiktok",
+    "account": "default",
+    "auto": true,
+    "hashtags": [],
+    "disclaimer": "Hình ảnh và giọng đọc do AI tạo.",
+    "labels": {"aigc": true, "require_aigc": true, "brand_organic": false, "brand_content": false},
+    "interactions": {"comment": true, "duet": false, "stitch": false},
+    "schedule": {"days": [], "time": "19:30", "tz": "Asia/Ho_Chi_Minh"},
+    "max_posts_per_day": 2,
+    "checklist": []
+  }
+}

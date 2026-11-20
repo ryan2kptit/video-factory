@@ -1,0 +1,28 @@
+{
+  "source": "MEO_b3f21c6935_c0.png",
+  "scores": {
+    "candidates": [
+      {
+        "index": 0,
+        "match": 9,
+        "consistency": 9,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Chubby orange tabby on all fours, white chest, lazy eyes, no clothes; clean turnaround and expressions.",
+        "total": 54
+      },
+      {
+        "index": 1,
+        "match": 9,
+        "consistency": 9,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Same natural four-legged tabby, consistent colors and thick outlines; clear views on plain cream background.",
+        "total": 54
+      }
+    ],
+    "best": 0
+  }
+}

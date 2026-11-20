@@ -1,0 +1,104 @@
+{
+  "_changes": [
+    "2026-11-15 v1 DRAFT (side session, pending the user's OK at gate 1): from the Claude Doc tab 'Kịch bản mùa 1' rev 111, Tập 2 (VO code block + 'Hình chính'). Narrator in Northern wording (season rule since 2026-11-14): coi→xem, ba lẻ hai→ba linh hai, nha→nhé, máy lạnh→điều hoà, tới→đến, ngàn→nghìn, mấy người→mọi người/các bạn, trễ→chậm, xài→dùng, vầy→thế này, vô→vào. Linh's line 'Tui có xài gì đâu' → 'Tôi có dùng gì đâu' as decided for Ep1. Level-B delivery tags on comment lines (v02, v06, v07, v14). Title follows the Ep1 end card. Doc still has the Southern text: the main session updates it.",
+    "2026-11-15 v1 approved by the user at gate 1 (wording table OK). Tuấn's catchphrase changed to 'Khỏi tính tao nhé' (v13, v14, shot 11 tag, Tập 3 title card): the Tập 3 title in the doc changes too.",
+    "2026-11-15 gate 2: shot 01 re-rolled (user OK): both first candidates drew Hà child-sized in the doorway; prompt now says the three are adults of the same height.",
+    "2026-11-15 draft cut: three popups ran off the right edge; shortened (shots 04, 09). overlays.popup now wraps onto two lines when the minimum font size still does not fit."
+  ],
+  "_source": "Claude Doc 'Series Phòng 302', tab 'Kịch bản mùa 1', Tập 2 (rev 111): VO code block, 'Hình chính' list, 'Thẻ Sổ Mèo – Điện tháng 6'. VO split into one segment per shot.",
+  "episode": 2,
+  "series": "Phòng 302",
+  "title": "Tôi có dùng gì đâu",
+  "header": "PHÒNG 302 · TẬP 2",
+  "twist_segment": "v08",
+  "voice": {"gap_s": 0.3, "lead_in_s": 0.15},
+
+  "caption_replace": {
+    "Phòng ba linh hai": "Phòng 302",
+    "Cuối tháng sáu": "Cuối tháng 6",
+    "chia bốn": "chia 4",
+    "Ba đứa": "3 đứa",
+    "ba đứa": "3 đứa",
+    "một triệu": "1 triệu",
+    "mười ngày": "10 ngày"
+  },
+
+  "segments": [
+    {"id": "v01", "text": "Cả phòng nghĩ Linh ích kỷ. Còn Linh thì nghĩ... cả phòng đang tính toán với mình."},
+    {"id": "v02", "text": "[chuckle] Mèo Cam đây. Xem tiếp <emphasis>Phòng ba linh hai</emphasis> nhé."},
+    {"id": "v03", "text": "Cuối tháng sáu, hoá đơn điện dán lên cửa. Hà chia bốn, đều nhau. Không ai cãi."},
+    {"id": "v04", "text": "Nhưng có một chuyện ai cũng biết. Ba đứa đi làm, đi học cả ngày. Còn Linh làm ở nhà, điều hoà chạy từ sáng đến tối."},
+    {"id": "v05", "text": "Riêng cái máy đó ăn gần nửa tiền điện cả phòng."},
+    {"id": "v06", "text": "Tuấn thấy. Minh với Hà cũng thấy. Mà không ai nói, sợ bị bảo: [pause] có mấy chục nghìn cũng tính."},
+    {"id": "v07", "text": "[giggle] Mọi người đang xem <emphasis>Mèo Cam</emphasis> kể chuyện ở ghép."},
+    {"id": "v08", "text": "Còn đây là phần ba đứa kia không thấy. Điều hoà là văn phòng của Linh, tắt là chậm việc."},
+    {"id": "v09", "text": "Cái wifi cả phòng đang dùng? Linh tự bỏ một triệu nâng cấp từ tháng đầu, không nói ai. Bạn bè mà, kể ra làm gì."},
+    {"id": "v10", "text": "[sighs] Ở ghép là thế này: ai cũng thấy rõ phần người khác dùng nhiều hơn mình. Ít ai thấy phần người khác đã bỏ ra."},
+    {"id": "v11", "text": "Tối đó Hà nói đùa trong nhóm: \"Chắc phải gắn đồng hồ điện riêng cho phòng Linh quá.\" Linh trả lời đúng một câu: \"Tôi có dùng gì đâu.\" Rồi tắt điện thoại."},
+    {"id": "v12", "text": "Không ai biết câu đùa đó làm Linh buồn đến sáng."},
+    {"id": "v13", "text": "Còn Tuấn, không dám nói chuyện điều hoà, chọn cách khác. Tuấn nhắn vào nhóm: \"Tháng sau tao về quê mười ngày. Khỏi tính tao nhé.\""},
+    {"id": "v14", "text": "Phòng các bạn chia tiền điện kiểu gì: chia đều, hay ai dùng bao nhiêu trả bấy nhiêu? [chuckle] Comment đi. Tập sau: mười ngày vắng nhà, và câu <emphasis>\"khỏi tính tao nhé\"</emphasis>."}
+  ],
+
+  "shots": [
+    {"id": "01", "segments": ["v01"], "characters": ["LINH", "MINH", "HA", "TUAN"],
+     "image_prompt": "[STYLE] [LINH] at her desk with headphones on, working on a laptop, a wall air conditioner above her blowing light-blue cool air lines; in the doorway behind her [MINH], [HA] and [TUAN] stand side by side and peek in with flat, judging expressions; all three are adults of about the same height, [HA] is a grown woman as tall as [MINH], not a child",
+     "motion": "Linh keeps working calmly; the three in the doorway blink and glance at each other; camera static",
+     "tags": [{"text": "CẢ PHÒNG: \"LINH ÍCH KỶ\"", "at": "Cả phòng"},
+              {"text": "LINH: \"CẢ PHÒNG TÍNH TOÁN VỚI MÌNH\"", "at": "Còn Linh"}]},
+
+    {"id": "02", "segments": ["v02"], "source_clip": "episodes/tap-01/work/clips/02_1868c0352d.mp4",
+     "tag": "MÈO CAM · PHÒNG 302"},
+
+    {"id": "03", "segments": ["v03"], "characters": ["CO_SAU", "HA"],
+     "image_prompt": "[STYLE] in an apartment corridor, [CO_SAU] pressing a blank paper bill onto an apartment door with both hands, [HA] standing beside her holding a calculator, looking at it",
+     "motion": "The landlady smooths the paper flat on the door; Hà looks at the calculator and nods; camera static",
+     "popups": [{"text": "HÀ: CHIA 4, ĐỀU NHAU", "color": "violet", "at": "Hà chia", "slot": 0}]},
+
+    {"id": "04", "segments": ["v04", "v05"], "characters": ["LINH"],
+     "image_prompt": "[STYLE] [LINH] at her desk working on a laptop with headphones on, a round wall clock behind her, an air conditioner on the wall blowing light-blue cool air lines, warm afternoon light from the window",
+     "motion": "Linh keeps typing; the cool air lines drift; the window light slowly warms; camera static",
+     "tags": [{"text": "Linh làm ở nhà · điều hoà từ sáng đến tối", "at": "Còn Linh"}],
+     "popups": [{"text": "ĐIỀU HOÀ ≈ 1/2 TIỀN ĐIỆN", "color": "red", "at": "Riêng cái máy", "slot": 0}]},
+
+    {"id": "05", "segments": ["v06"], "reuse": "01",
+     "tag": "\"Có mấy chục nghìn cũng tính\"", "tag_at": "sợ bị bảo"},
+
+    {"id": "06", "segments": ["v07"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": 0,
+     "tag": "Mèo Cam kể chuyện ở ghép"},
+
+    {"id": "07", "segments": ["v08"], "reuse": "04",
+     "tag": "ĐIỀU HOÀ = VĂN PHÒNG CỦA LINH", "tag_at": "Điều hoà là"},
+
+    {"id": "08", "segments": ["v09"], "characters": ["LINH"],
+     "image_prompt": "[STYLE] warm flashback tone, close-up of [LINH]'s hands in violet hoodie sleeves placing a new wifi router with small glowing lights on a wooden shelf",
+     "motion": "The router lights blink on; her hands let go and slowly move away; camera static",
+     "popups": [{"text": "WIFI: LINH TỰ BỎ 1.000.000Đ", "color": "violet", "at": "Linh tự bỏ", "slot": 0}]},
+
+    {"id": "09", "segments": ["v10"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": "end",
+     "popups": [{"text": "PHẦN DÙNG: AI CŨNG THẤY", "color": "red", "at": "ai cũng thấy", "slot": 0},
+                {"text": "PHẦN BỎ RA: ÍT AI THẤY", "color": "violet", "at": "Ít ai thấy", "slot": 1}]},
+
+    {"id": "10", "segments": ["v11", "v12"], "characters": ["LINH"],
+     "image_prompt": "[STYLE] [LINH] lying in bed at night under a blanket, her phone dark and face down on the blanket, sad eyes looking at the ceiling, dim blue night light",
+     "motion": "Linh blinks slowly and turns her face a little toward the wall; the phone stays face down; camera static",
+     "tags": [{"text": "HÀ: \"Gắn đồng hồ điện riêng cho phòng Linh quá\"", "at": "Tối đó"},
+              {"text": "LINH: \"Tôi có dùng gì đâu.\"", "at": "Linh trả lời"},
+              {"text": "Buồn đến sáng", "at": "Không ai biết"}]},
+
+    {"id": "11", "segments": ["v13"], "characters": ["TUAN"],
+     "image_prompt": "[STYLE] [TUAN] lying in bed at night holding a glowing phone with both hands, a small sly smile, no text on screen",
+     "motion": "Tuấn types on the phone with both thumbs and smirks; the phone stays in his hands; camera static",
+     "tag": "TUẤN: \"Khỏi tính tao nhé\"", "tag_at": "Tuấn nhắn"},
+
+    {"id": "12", "type": "card", "card": "so_meo", "card_style": "stacked", "duration": 4.0,
+     "card_title": "Sổ Mèo – Điện tháng 6",
+     "card_rows": [["Trong đầu Tuấn", "\"Linh dùng gần nửa tiền điện\"", "red"],
+                   ["Trong đầu Linh", "\"Wifi 1.000.000đ tôi bỏ, ai nhớ\"", "violet"],
+                   ["Trong sổ tím", "(trống)", "ink"],
+                   ["Minh vẫn chờ", "2.000.000đ", "red"]]},
+
+    {"id": "13", "segments": ["v14"], "source_clip": "episodes/tap-01/work/clips/14_cd85bd2dc3.mp4",
+     "tag": "TẬP 3: \"KHỎI TÍNH TAO NHÉ\"", "tag_at": "Tập sau"}
+  ]
+}

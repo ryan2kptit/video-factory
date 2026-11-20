@@ -1,0 +1,28 @@
+{
+  "source": "LINH_2eeeaf82c0_c1.png",
+  "scores": {
+    "candidates": [
+      {
+        "index": 0,
+        "match": 7,
+        "consistency": 8,
+        "style": 8,
+        "usable": 8,
+        "stray_text": false,
+        "notes": "Bob, oversized violet hoodie, white headphones present; face reads teen not 25, generic stylized features, orange accent barely used, ear-cup detail shifts between views.",
+        "total": 46
+      },
+      {
+        "index": 1,
+        "match": 8,
+        "consistency": 9,
+        "style": 8,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Same outfit and plain white headphones across all views; orange drawstrings, laces, and anger mark fit the accent. Still reads younger than 25; outlines dark rather than clearly brown.",
+        "total": 51
+      }
+    ],
+    "best": 1
+  }
+}

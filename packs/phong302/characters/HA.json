@@ -1,0 +1,28 @@
+{
+  "source": "HA_a86211afda_c0.png",
+  "scores": {
+    "candidates": [
+      {
+        "index": 0,
+        "match": 8,
+        "consistency": 9,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Young woman, high black ponytail, mustard apron over white tee; bare legs and orange shoes. Clean consistent turnaround and expressions on plain cream; no violet, no text.",
+        "total": 52
+      },
+      {
+        "index": 1,
+        "match": 8,
+        "consistency": 9,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Same face, ponytail, apron and tee, but adds unspecified orange pants and white shoes; shorter apron. Equally clean and consistent; no violet, no text.",
+        "total": 52
+      }
+    ],
+    "best": 0
+  }
+}

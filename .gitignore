@@ -1,0 +1,22 @@
+# secrets: API keys and TikTok login tokens never go into git
+.env
+.env.*
+!.env.example
+.secrets/
+
+# generated: every run's work, review and output files
+runs/
+tests/fixtures/legacy/
+packs/*/characters/candidates/
+# the template pack ships without character sheets (a sheet made while testing it must not leak into new channels)
+packs/_template/characters/*
+!packs/_template/characters/.gitkeep
+
+# tooling
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.omc/

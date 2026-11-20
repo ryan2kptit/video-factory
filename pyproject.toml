@@ -1,0 +1,31 @@
+[project]
+name = "vfactory"
+version = "0.1.0"
+description = "Video factory: episode spec + channel pack -> vertical video -> TikTok post, with provider plugins"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.31",
+  "Pillow>=10",
+  "python-dotenv>=1.0",
+  "numpy>=1.26",
+  "fonttools>=4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+vf = "vfactory.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["vfactory*"]
+
+[tool.setuptools.package-data]
+vfactory = ["defaults.json", "review/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

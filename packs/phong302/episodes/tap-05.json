@@ -1,0 +1,104 @@
+{
+  "_changes": [
+    "2026-11-17 v1 DRAFT (production session, pending the user's OK at gate 1): from the Claude Doc tab 'Kịch bản mùa 1' rev 111, Tập 5 (VO code block, 'Hình chính', 'Thẻ Sổ Mèo – Tháng 9'). Narrator in Northern wording: coi→xem, ba lẻ hai→ba linh hai, vô→vào, qua (Minh)→sang, mấy người→các bạn. Character lines: Hà keeps her on-screen voice ('Bill tui gửi trong nhóm rồi mà', 'ai ăn nấy nấu nha'); the roommate's chat line 'ai ăn hết mì của tui' kept; Linh's line in Northern to match her catchphrase 'Tôi có dùng gì đâu' ('Tối nay người yêu tôi sang ngủ nhé'); card row of the three in Northern ('Tôi chuyển rồi mà'). Level-B delivery tags on comment lines (v02, v05, v13).",
+    "2026-11-18 gates 1–3 approved by the user. v08 take 2: the Voice Changer turned 'chuyển' into 'chuyện' (helios source was right); take 2 read correctly in the per-segment STT check. 5 clips re-rolled by QA. Cut 76.7 s, xAI $4.34, 809 credits."
+  ],
+  "_source": "Claude Doc 'Series Phòng 302', tab 'Kịch bản mùa 1', Tập 5 (rev 111): VO code block, 'Hình chính' list, 'Thẻ Sổ Mèo – Tháng 9'. VO split into one segment per shot.",
+  "episode": 5,
+  "series": "Phòng 302",
+  "title": "Bill tui gửi trong nhóm rồi mà",
+  "header": "PHÒNG 302 · TẬP 5",
+  "twist_segment": "v07",
+  "voice": {"gap_s": 0.3, "lead_in_s": 0.15},
+
+  "caption_replace": {
+    "Phòng ba linh hai": "Phòng 302",
+    "phòng ba linh hai": "phòng 302",
+    "Bốn tháng": "4 tháng",
+    "Một triệu mốt": "1,1 triệu",
+    "một triệu mốt": "1,1 triệu",
+    "Bốn đứa, bốn bữa": "4 đứa, 4 bữa",
+    "ba đứa": "3 đứa"
+  },
+
+  "segments": [
+    {"id": "v01", "text": "Tờ giấy Minh dán lên tủ lạnh là để nói với cả phòng. Hà thì đọc nó như... nói riêng với mình."},
+    {"id": "v02", "text": "[chuckle] Mèo Cam đây. Xem tiếp <emphasis>Phòng ba linh hai</emphasis> nhé."},
+    {"id": "v03", "text": "Bốn tháng nay, Hà đi chợ, nấu cơm cho cả phòng. Đi chợ về, Hà chụp hoá đơn gửi vào nhóm. Ai hỏi tiền chợ, Hà chỉ nói: \"Bill tui gửi trong nhóm rồi mà.\""},
+    {"id": "v04", "text": "Mà nhóm chat phòng ba linh hai, mỗi tuần mấy trăm tin. Meme, hỏi mượn sạc, \"ai ăn hết mì của tui\". Hoá đơn của Hà trôi mất giữa đó."},
+    {"id": "v05", "text": "[giggle] Mọi người đang xem <emphasis>Mèo Cam</emphasis> kể chuyện ở ghép."},
+    {"id": "v06", "text": "Hà ngồi cộng lại. Một triệu mốt, chưa ai trả. Hà không nhắc. Nhắc thì thành người đi đòi tiền cơm. Mà nấu cho bạn ăn, ai lại đi đòi."},
+    {"id": "v07", "text": "Còn ba đứa kia? Linh tắt thông báo nhóm từ lâu, vì họp online cả ngày."},
+    {"id": "v08", "take": 2, "text": "Tuấn có chuyển, mà chuyển nhầm sang Minh. Minh tưởng tiền gas tháng trước. Đứa nào cũng nghĩ mình xong rồi."},
+    {"id": "v09", "text": "[sighs] Nhóm chat là chỗ nói chuyện, không phải chỗ nhớ tiền. Bill gửi vào đó, như bỏ thư vào một cái thùng không ai mở."},
+    {"id": "v10", "text": "Hà không giận vì một triệu mốt. Hà giận vì cảm giác mình là người làm, mà không ai thấy."},
+    {"id": "v11", "text": "Tối đó, Hà nhắn: \"Từ tuần sau, ai ăn nấy nấu nha.\" Bốn đứa, bốn bữa tối riêng. Lần đầu tiên."},
+    {"id": "v12", "text": "Rồi Linh nhắn thêm một câu: \"Tối nay người yêu tôi sang ngủ nhé.\""},
+    {"id": "v13", "text": "Phòng các bạn, ai là người nấu cho cả phòng? [chuckle] Tag người đó vào, cảm ơn một câu đi. Tập sau: <emphasis>người thứ năm</emphasis>."}
+  ],
+
+  "shots": [
+    {"id": "01", "segments": ["v01"], "characters": ["HA"],
+     "image_prompt": "[STYLE] [HA] standing in front of the fridge in the small kitchen, reading a blank white paper note taped on the fridge door, arms hanging at her sides, hurt quiet expression, no writing on the note",
+     "motion": "Hà reads the note, her lips press together and her eyes lower; her arms stay at her sides; camera static",
+     "tags": [{"text": "MINH: nói với cả phòng", "at": "Tờ giấy"},
+              {"text": "HÀ: \"nói riêng với mình\"", "at": "Hà thì"}]},
+
+    {"id": "02", "segments": ["v02"], "source_clip": "episodes/tap-01/work/clips/02_1868c0352d.mp4",
+     "tag": "MÈO CAM · PHÒNG 302"},
+
+    {"id": "03", "segments": ["v03"], "characters": ["HA"],
+     "image_prompt": "[STYLE] [HA] at the kitchen counter, two full grocery bags set down beside her, holding her phone in both hands above a blank paper receipt lying flat on the counter to take a photo of it, no text on the receipt or the screen",
+     "motion": "Hà holds the phone steady over the receipt and the phone flashes once; the phone stays in her hands; camera static",
+     "tag": "HÀ: \"Bill tui gửi trong nhóm rồi mà\"", "tag_at": "Ai hỏi"},
+
+    {"id": "04", "segments": ["v04"],
+     "image_prompt": "[STYLE] a big smartphone screen filling the frame, showing a stream of colorful abstract chat bubbles and little cat stickers, no letters, no readable text, no numbers",
+     "motion": "The chat bubbles and cat stickers scroll upward quickly and keep coming; the phone stays still; camera static",
+     "popups": [{"text": "MỖI TUẦN: VÀI TRĂM TIN", "color": "violet", "at": "mỗi tuần", "slot": 0}],
+     "tag": "Hoá đơn của Hà trôi mất", "tag_at": "Hoá đơn"},
+
+    {"id": "05", "segments": ["v05"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": 0,
+     "tag": "Mèo Cam kể chuyện ở ghép"},
+
+    {"id": "06", "segments": ["v06"], "characters": ["HA"],
+     "image_prompt": "[STYLE] [HA] cooking alone in the small kitchen at night, steam rising from a pot, the bedroom doors in the background all closed, a quiet tired face",
+     "motion": "Hà stirs the pot slowly with a ladle; the steam rises; the doors stay closed; camera static",
+     "popups": [{"text": "TIỀN CHỢ: 1.100.000Đ · CHƯA AI TRẢ", "color": "red", "at": "Một triệu mốt", "slot": 0}]},
+
+    {"id": "07", "segments": ["v07", "v08"], "characters": ["LINH", "TUAN"],
+     "image_prompt": "[STYLE] full-frame composition of two rooms stacked one above the other, filling the whole vertical frame edge to edge: top room [LINH] at her desk in an online meeting on a laptop with headphones on; bottom room [TUAN] sitting on his bed holding his phone in both hands with a confused face; no text on any screen",
+     "motion": "Linh nods at the laptop meeting; Tuấn tilts his head at his phone; the phone stays in his hands; camera static",
+     "tags": [{"text": "LINH: tắt thông báo nhóm", "at": "Linh tắt"},
+              {"text": "TUẤN: CHUYỂN NHẦM SANG MINH", "at": "Tuấn có chuyển"},
+              {"text": "MINH TƯỞNG: TIỀN GAS", "at": "Minh tưởng"}]},
+
+    {"id": "08", "segments": ["v09"], "source_clip": "episodes/tap-01/work/clips/01_a190637e74.mp4", "clip_from": "end",
+     "popups": [{"text": "NHÓM CHAT: CHỖ NÓI CHUYỆN", "color": "violet", "at": "Nhóm chat", "slot": 0},
+                {"text": "KHÔNG PHẢI CHỖ NHỚ TIỀN", "color": "red", "at": "không phải chỗ", "slot": 1}]},
+
+    {"id": "09", "segments": ["v10"], "reuse": "06",
+     "tag": "Làm mà không ai thấy", "tag_at": "Hà giận"},
+
+    {"id": "10", "segments": ["v11"], "characters": ["MINH", "LINH", "HA", "TUAN"],
+     "image_prompt": "[STYLE] full-frame cutaway grid of four small rooms, two rooms on top and two below, filling the whole vertical frame edge to edge; in each room one person eats dinner alone at a small desk with a bowl: top left [MINH], top right [LINH], bottom left [HA], bottom right [TUAN]; all four are adults; quiet evening light",
+     "motion": "Each of them eats slowly from the bowl and does not look up; camera static",
+     "tags": [{"text": "HÀ: \"Từ tuần sau, ai ăn nấy nấu nha.\"", "at": "Tối đó"},
+              {"text": "4 đứa · 4 bữa tối riêng", "at": "Bốn đứa"}]},
+
+    {"id": "11", "segments": ["v12"], "characters": ["LINH"],
+     "image_prompt": "[STYLE] [LINH] sitting cross-legged on her bed in the evening holding her phone in both hands, a small shy smile, headphones around her neck, no text on screen",
+     "motion": "Linh looks at the phone and smiles a little shyly; the phone stays in both hands; camera static",
+     "tag": "LINH: \"Tối nay người yêu tôi sang ngủ nhé.\"", "tag_at": "Rồi Linh"},
+
+    {"id": "12", "type": "card", "card": "so_meo", "card_style": "stacked", "duration": 4.0,
+     "card_title": "Sổ Mèo – Tháng 9",
+     "card_rows": [["Trong đầu Hà", "\"Chợ 1.100.000đ chưa ai trả\"", "red"],
+                   ["Trong đầu 3 đứa kia", "\"Tôi chuyển rồi mà\"", "violet"],
+                   ["Trong sổ tím", "(trống)", "ink"],
+                   ["Minh vẫn chờ", "2.000.000đ + lặt vặt", "red"]]},
+
+    {"id": "13", "segments": ["v13"], "source_clip": "episodes/tap-01/work/clips/14_cd85bd2dc3.mp4",
+     "tag": "TẬP 6: \"NGƯỜI THỨ NĂM\"", "tag_at": "Tập sau"}
+  ]
+}

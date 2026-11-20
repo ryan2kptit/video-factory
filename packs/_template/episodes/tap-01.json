@@ -1,0 +1,29 @@
+{
+  "spec_version": 1,
+  "episode": 1,
+  "title": "Tập mẫu",
+  "twist_segment": "v03",
+  "caption_replace": {"hai trăm nghìn": "200.000đ"},
+  "segments": [
+    {"id": "v01", "text": "Đây là tập mẫu của factory. Mỗi đoạn lời là một câu dẫn."},
+    {"id": "v02", "text": "Shot này dùng ảnh tĩnh zoom chậm, nên không tốn tiền video."},
+    {"id": "v03", "text": "Còn đây là cú lật: hai trăm nghìn biến mất."},
+    {"id": "v04", "text": "Theo dõi kênh để xem tập sau nhé."}
+  ],
+  "shots": [
+    {"id": "01", "segments": ["v01"], "characters": ["HERO"],
+     "image_prompt": "[STYLE] [HERO] standing at a bus stop in the rain, holding an umbrella in both hands, calm face",
+     "motion": "rain falls; she keeps holding the umbrella; camera static",
+     "tag": "TẬP MẪU", "tag_at": "Đây là"},
+    {"id": "02", "segments": ["v02"], "image_prompt": "[STYLE] an empty bus stop at night, wet street", "animate": "still"},
+    {"id": "03", "segments": ["v03"], "reuse": "01",
+     "popups": [{"text": "-200.000Đ", "color": "red", "at": "hai trăm"}]},
+    {"id": "04", "type": "card", "card": "ledger", "duration": 3.0, "card_title": "Sổ ghi",
+     "card_rows": [["Mất", "200.000đ", "red"], ["Còn", "0đ", "ink"]]},
+    {"id": "05", "segments": ["v04"], "reuse": "01", "tag": "TẬP SAU"}
+  ],
+  "publish": {
+    "caption": ["Một tập mẫu để thử factory.", "Bạn sẽ làm gì nếu mất 200 nghìn?"],
+    "hashtags": ["#tapmau"]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "MINH_1b1064c9ce_c0.png",
+  "scores": {
+    "candidates": [
+      {
+        "index": 0,
+        "match": 9,
+        "consistency": 9,
+        "style": 9,
+        "usable": 9,
+        "stray_text": false,
+        "notes": "Young man with glasses, side-parted hair, light-blue shirt, slim build; violet pants and orange shoes fit the accent palette. Outfit stays consistent across clear turnaround and expression views.",
+        "total": 54
+      },
+      {
+        "index": 1,
+        "match": 8,
+        "consistency": 8,
+        "style": 8,
+        "usable": 8,
+        "stray_text": false,
+        "notes": "Same character traits and clean sheet layout, but navy pants and white shoes miss the violet-orange accents. One full-body view has an open mouth instead of a neutral pose.",
+        "total": 48
+      }
+    ],
+    "best": 0
+  }
+}

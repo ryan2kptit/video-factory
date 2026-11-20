@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duyệt & đăng</title>
+<style>
+  :root { --bg:#f7f5f0; --card:#fff; --ink:#16161d; --muted:#6b6b76; --line:#e4e1d8; --accent:#4536f2; --warn:#b4231f; --ok:#1d7a3e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141418; --card:#1e1e24; --ink:#f1f0ec; --muted:#a3a2ad; --line:#33333c; --accent:#8c82ff; --warn:#ff7a72; --ok:#5fd18a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 64px; display:grid; grid-template-columns: 340px 1fr; gap: 24px; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+  h1 { font-size: 20px; margin: 0 0 4px; } h2 { font-size: 15px; margin: 0 0 8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+  video { width:100%; border-radius: 10px; background:#000; aspect-ratio: 9/16; }
+  .muted { color: var(--muted); font-size: 13px; }
+  label { display:block; margin: 6px 0; }
+  textarea { width:100%; min-height: 150px; font: inherit; padding: 10px; border-radius: 8px; border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+  select, input[type=datetime-local] { font: inherit; padding: 8px; border-radius: 8px; border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+  .row { display:flex; gap: 12px; flex-wrap: wrap; align-items:center; }
+  .acct { display:flex; gap:12px; align-items:center; }
+  .acct img { width:44px; height:44px; border-radius:50%; background:var(--line); }
+  .notes li { color: var(--warn); }
+  button { font: inherit; padding: 12px 18px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor:pointer; }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 600; }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  .msg { margin-top: 12px; font-weight: 600; } .msg.err { color: var(--warn); } .msg.ok { color: var(--ok); }
+  .disabled { opacity:.5; }
+  img.cover { width: 96px; border-radius: 8px; border:1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <video id="vid" controls playsinline preload="metadata"></video>
+    <p class="muted" id="vinfo"></p>
+    <div class="card"><h2>Ảnh bìa</h2><img class="cover" id="cover" alt="ảnh bìa"></div>
+  </section>
+  <section>
+    <h1 id="title">Đang tải…</h1>
+    <p class="muted" id="sub"></p>
+
+    <div class="card">
+      <h2>Tài khoản sẽ nhận bài</h2>
+      <div class="acct"><img id="avatar" alt=""><div><b id="nick"></b><div class="muted" id="uname"></div></div></div>
+      <p class="muted" id="provnote"></p>
+    </div>
+
+    <div class="card" id="notesCard" hidden>
+      <h2>Còn cần xem trước khi đăng</h2>
+      <ul class="notes" id="notes"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Caption (sửa được)</h2>
+      <textarea id="caption"></textarea>
+      <p class="muted"><span id="capLen">0</span>/2200 ký tự</p>
+    </div>
+
+    <div class="card">
+      <h2>Ai được xem</h2>
+      <select id="privacy"><option value="" selected disabled>— Chọn quyền riêng tư —</option></select>
+      <p class="muted">TikTok yêu cầu bạn tự chọn, không có lựa chọn mặc định.</p>
+      <h2 style="margin-top:12px">Cho phép người xem</h2>
+      <label id="lc"><input type="checkbox" id="i_comment"> Bình luận</label>
+      <label id="ld"><input type="checkbox" id="i_duet"> Duet</label>
+      <label id="ls"><input type="checkbox" id="i_stitch"> Stitch</label>
+      <p class="muted" id="interHint"></p>
+    </div>
+
+    <div class="card">
+      <h2>Nhãn</h2>
+      <label><input type="checkbox" id="l_aigc"> Nội dung do AI tạo (AI-generated)</label>
+      <label><input type="checkbox" id="disclose"> Công khai nội dung thương mại</label>
+      <div id="discloseOpts" hidden style="margin-left:24px">
+        <label><input type="checkbox" id="l_org"> Your brand: quảng bá cho chính bạn (nhãn "Promotional content")</label>
+        <label><input type="checkbox" id="l_brand"> Branded content: hợp tác trả phí với bên khác (nhãn "Paid partnership")</label>
+      </div>
+      <p class="muted" id="labelHint"></p>
+      <p class="muted">Nhãn không gỡ được sau khi đăng.</p>
+    </div>
+
+    <div class="card">
+      <h2>Khi nào đăng</h2>
+      <label><input type="radio" name="when" value="scheduled" id="w_sched"> Theo lịch: <b id="schedAt"></b></label>
+      <label><input type="radio" name="when" value="now" id="w_now"> Đăng ngay</label>
+      <label><input type="radio" name="when" value="custom" id="w_custom"> Giờ khác: <input type="datetime-local" id="customAt"></label>
+    </div>
+
+    <div class="card">
+      <label><input type="checkbox" id="consent"> <span id="consentText"></span></label>
+      <div class="row" style="margin-top:12px">
+        <button id="approveOnly">Chỉ duyệt, chưa đăng</button>
+        <button class="primary" id="post" disabled>Duyệt & đăng</button>
+      </div>
+      <div class="msg" id="msg"></div>
+      <p class="muted">Sau khi gửi, TikTok có thể cần vài phút xử lý trước khi bài hiện ra.</p>
+    </div>
+  </section>
+</main>
+<script>
+const T = "__TOKEN__";
+const $ = (id) => document.getElementById(id);
+let D = null;
+async function load() {
+  D = await (await fetch(`/data?t=${T}`)).json();
+  const p = D.package, a = D.account;
+  $("title").textContent = `${D.pack} · ${D.slug}: ${D.title}`;
+  $("sub").textContent = `Video ${p.seconds} giây · sha256 ${p.video_sha256.slice(0, 12)}… · cổng final: ${D.final_status}`;
+  $("vid").src = `/video?t=${T}`; $("cover").src = `/cover?t=${T}`;
+  $("vinfo").textContent = `Ảnh bìa lấy ở giây ${p.cover_at_s.toFixed(1)}.`;
+  $("nick").textContent = a.nickname || "(không rõ)"; $("uname").textContent = a.username ? "@" + a.username : "";
+  if (a.avatar_url) $("avatar").src = a.avatar_url;
+  $("provnote").textContent = D.provider === "tiktok" && D.provider_info.audit_needed_for_public
+    ? "Nếu app TikTok của bạn chưa qua audit, TikTok chỉ cho đăng 'Chỉ mình tôi' lên tài khoản đang để riêng tư." : `Nơi đăng: ${D.provider}`;
+  if (D.notes.length) { $("notesCard").hidden = false; $("notes").innerHTML = D.notes.map(n => `<li>${esc(n)}</li>`).join(""); }
+  $("caption").value = p.caption; capLen();
+  for (const opt of (a.privacy_options || [])) {
+    const o = document.createElement("option"); o.value = opt; o.textContent = D.privacy_vi[opt] || opt; $("privacy").appendChild(o);
+  }
+  const dis = { comment: a.comment_disabled, duet: a.duet_disabled, stitch: a.stitch_disabled };
+  for (const [k, lab] of [["comment", "lc"], ["duet", "ld"], ["stitch", "ls"]]) {
+    if (dis[k]) { $("i_" + k).disabled = true; $(lab).classList.add("disabled"); }
+  }
+  const rec = p.interactions;
+  $("interHint").textContent = `Kênh này thường để: bình luận ${rec.comment ? "mở" : "tắt"}, duet ${rec.duet ? "mở" : "tắt"}, stitch ${rec.stitch ? "mở" : "tắt"}.`;
+  $("l_aigc").checked = !!p.labels.aigc;
+  if (p.labels.require_aigc) { $("l_aigc").disabled = true; $("l_aigc").checked = true; }
+  $("labelHint").textContent = `Kênh này thường bật: ${[p.labels.brand_organic && "Your brand", p.labels.brand_content && "Branded content"].filter(Boolean).join(", ") || "không có nhãn thương mại"}.`;
+  if (p.scheduled_at) { $("schedAt").textContent = new Date(p.scheduled_at).toLocaleString("vi-VN"); $("w_sched").checked = true; }
+  else { $("w_sched").disabled = true; $("schedAt").textContent = "(kênh chưa đặt lịch)"; $("w_now").checked = true; }
+  if (D.result) showMsg(`Lần đăng trước: ${D.result.status} ${D.result.url || ""}`, D.result.status !== "FAILED");
+  update();
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c])); }
+function capLen() { $("capLen").textContent = $("caption").value.length; }
+function branded() { return $("disclose").checked && $("l_brand").checked; }
+function update() {
+  $("discloseOpts").hidden = !$("disclose").checked;
+  const priv = $("privacy");
+  for (const o of priv.options) if (o.value === "SELF_ONLY") o.disabled = branded();
+  if (branded() && priv.value === "SELF_ONLY") priv.value = "";
+  $("consentText").textContent = branded()
+    ? "Khi đăng, bạn đồng ý với Branded Content Policy và Music Usage Confirmation của TikTok. (By posting, you agree to TikTok's Branded Content Policy and Music Usage Confirmation.)"
+    : "Khi đăng, bạn đồng ý với Music Usage Confirmation của TikTok. (By posting, you agree to TikTok's Music Usage Confirmation.)";
+  const discloseOk = !$("disclose").checked || $("l_org").checked || $("l_brand").checked;
+  const capOk = $("caption").value.length <= 2200;
+  $("post").disabled = !(priv.value && $("consent").checked && discloseOk && capOk);
+}
+function whenValue() {
+  if ($("w_now").checked) return "now";
+  if ($("w_custom").checked && $("customAt").value) return $("customAt").value;
+  return "scheduled";
+}
+function showMsg(t, ok) { $("msg").textContent = t; $("msg").className = "msg " + (ok ? "ok" : "err"); }
+async function send(body) {
+  $("post").disabled = true; $("approveOnly").disabled = true; showMsg("Đang xử lý…", true);
+  const r = await fetch(`/?t=${T}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json();
+  if (!r.ok) { showMsg(j.error || "Lỗi", false); $("approveOnly").disabled = false; update(); return; }
+  let t = j.message || "Xong.";
+  if (j.result) t += ` Trạng thái: ${j.result.status}${j.result.url ? " · " + j.result.url : ""}`;
+  showMsg(t, true);
+}
+for (const id of ["privacy", "consent", "disclose", "l_org", "l_brand", "caption"]) $(id).addEventListener("input", () => { capLen(); update(); });
+$("approveOnly").onclick = () => send({ action: "approve_only" });
+$("post").onclick = () => send({
+  action: "approve_and_post", consent: $("consent").checked, privacy: $("privacy").value, caption: $("caption").value,
+  when: whenValue(), disclose: $("disclose").checked,
+  labels: { aigc: $("l_aigc").checked, brand_organic: $("disclose").checked && $("l_org").checked, brand_content: $("disclose").checked && $("l_brand").checked },
+  interactions: { comment: $("i_comment").checked, duet: $("i_duet").checked, stitch: $("i_stitch").checked },
+});
+load().catch(e => showMsg("Không tải được dữ liệu: " + e, false));
+</script>
+</body>
+</html>

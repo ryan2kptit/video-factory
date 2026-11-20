@@ -1,0 +1,130 @@
+{
+  "_note": "Factory defaults. A channel pack (packs/<channel>/pack.json) is deep-merged over this file, then an episode's own voice/video/image/look/captions/publish/budget blocks are merged over the pack.",
+
+  "channel": {
+    "name": "",
+    "handle": "",
+    "series": "",
+    "language": "vi",
+    "header_template": ""
+  },
+
+  "tokens": {},
+  "token_addenda": {},
+
+  "characters": {
+    "sheet_prompt": "[STYLE] Character reference sheet of [{KEY}]: front view, three-quarter view, side view and back view, plus four facial expressions (smile, worried, embarrassed, angry). Plain background, evenly spaced, identical outfit in every view.",
+    "sheet_prompt_overrides": {},
+    "sheet_aspect_ratio": "16:9",
+    "sheet_candidates": 2,
+    "sheet_resolution": "1k"
+  },
+
+  "voice": {
+    "language": "vi",
+    "gap_s": 0.3,
+    "lead_in_s": 0.2,
+    "tts": {"provider": "xai", "voice": "helios", "speed": 1.0, "tag_map": {}},
+    "convert": null,
+    "tempo": 1.0,
+    "check": {"enabled": true, "passes": 2, "watch_words": []},
+    "dialect": {"name": "", "avoid": {}}
+  },
+
+  "image": {"provider": "xai", "model": "grok-imagine-image-2.0", "candidates": 2, "resolution": "1k", "aspect_ratio": "9:16"},
+  "vision": {"provider": "xai", "model": "grok-4.7"},
+  "stt": {"provider": "xai"},
+  "llm": {"provider": "xai", "model": "grok-4.7"},
+
+  "video": {
+    "provider": "xai",
+    "model": "grok-imagine-video-1.5-lite",
+    "resolution": "720p",
+    "mode": "i2v",
+    "prompt_suffix": "camera mostly static, keep the art style unchanged",
+    "min_duration": 2,
+    "parallel": 4,
+    "reuse_existing": true,
+    "reuse_shortfall_s": 1.5,
+    "max_slowdown": 1.15,
+    "qa": true,
+    "qa_fail_severity": 5,
+    "qa_retry": 1,
+    "repair_line": "Hands keep holding the objects they already hold the whole time; nothing floats in the air; no new hand gestures."
+  },
+
+  "look": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "colors": {"cream": "#FFF4E3", "violet": "#4536F2", "orange": "#FF8A3D", "red": "#E5484D", "ink": "#101016", "white": "#FFFFFF"},
+    "accent": "violet",
+    "fonts": {
+      "caption": "BeVietnamPro-Bold.ttf",
+      "number": "BeVietnamPro-ExtraBold.ttf",
+      "label": "BeVietnamPro-ExtraBold.ttf",
+      "small": "BeVietnamPro-SemiBold.ttf"
+    },
+    "layout": {
+      "caption_size": 60, "caption_width": 940, "caption_bottom": 1590, "caption_stroke": 5,
+      "tag_size": 52, "tag_width": 900, "tag_y": 245, "tag_color": "violet",
+      "header_size": 34, "header_y": 92, "header_bg": "cream",
+      "popup_size": 104, "popup_width": 960, "popup_center_y": 720, "popup_slot_gap": 200
+    },
+    "music": null,
+    "music_db_below_voice": 20,
+    "twist_pause_s": 0.5,
+    "sfx_ding": true,
+    "loudness_lufs": -16
+  },
+
+  "captions": {"max_chars": 28, "max_words": 7, "soft_break_min": 12, "replace": {}},
+
+  "cards": {
+    "end": {"renderer": "end"},
+    "ledger": {"renderer": "ledger", "footer": ""}
+  },
+
+  "lint": {
+    "motion": [
+      {"prompt": "\\b(holding|holds|carrying|carries|with a (phone|cup|bag|laptop|contract))\\b",
+       "motion": "\\b(push(es)?|scratch(es)?|wave(s)?|raise(s)?|clap(s)?|adjust(s)?|point(s)?|rub(s)?|wipe(s)?|grab(s)?|reach(es)?|cover(s)?|fix(es)?|touch(es)?|hands? up)\\b",
+       "msg": "ảnh có nhân vật đang cầm đồ, nhưng chuyển động bắt tay làm việc khác. Model video dễ để đồ vật lơ lửng. Nên giữ tay trên đồ vật."},
+      {"motion": "\\b(pan|pans|panning|dolly|tracking shot|orbit|zoom out)\\b",
+       "msg": "chuyển động có lia máy. Model phải tự vẽ thêm cảnh và dễ ra hình ma. Nên để máy đứng yên, chỉ cho nhân vật cử động."},
+      {"motion": "\\b(fingers?|counts? on)\\b",
+       "msg": "chuyển động dùng ngón tay. Ngón tay hay bị dính hoặc thừa. Nên dùng cử chỉ cả bàn tay."}
+    ],
+    "popup_max_chars": 34
+  },
+
+  "qa": {
+    "style_desc": "flat 2D animated series",
+    "style_check": "flat 2D vector, thick outlines, flat colors with no paint texture",
+    "image_weights": {"face": 2, "outfit": 1.5, "style": 1, "scene": 1, "stray_text": -8, "not_full_bleed": -8, "bad_ratio": -10},
+    "sheet_weights": {"match": 2, "consistency": 2, "style": 1, "usable": 1, "stray_text": -4},
+    "clip_frames": [0.05, 0.25, 0.4, 0.55, 0.75, 0.95],
+    "final": {"duration_s": [15, 180], "lufs_tolerance": 2.0, "bottom_safe_px": 330, "top_safe_px": 80}
+  },
+
+  "gates": {"list": ["script", "images", "final"], "strict": false},
+
+  "budget": {"max_usd": null, "max_credits": null},
+
+  "publish": {
+    "provider": "tiktok",
+    "account": "default",
+    "auto": true,
+    "caption_template": "{caption}\n{hashtags}\n{disclaimer}",
+    "hashtags": [],
+    "disclaimer": "",
+    "labels": {"aigc": true, "require_aigc": true, "brand_organic": false, "brand_content": false},
+    "interactions": {"comment": true, "duet": false, "stitch": false},
+    "schedule": {"days": [], "time": "19:30", "tz": "Asia/Ho_Chi_Minh"},
+    "cover_at_s": 0.5,
+    "max_posts_per_day": 3,
+    "checklist": []
+  },
+
+  "api_limits": {}
+}

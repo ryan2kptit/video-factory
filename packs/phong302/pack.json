@@ -1,0 +1,144 @@
+{
+  "id": "phong302",
+  "_source": "Translated on 2026-11-20 from phong302-pipeline/bible/bible.json (the live pipeline, unchanged). Tokens are verbatim from the Claude Doc section 6; change a word and the characters drift.",
+
+  "channel": {
+    "name": "Mèo Cam kể chuyện",
+    "handle": "@meocam.kechuyen",
+    "series": "Phòng 302",
+    "language": "vi",
+    "header_template": "PHÒNG 302 · TẬP {episode}"
+  },
+
+  "tokens": {
+    "STYLE": "Flat 2D vector illustration, thick clean dark-brown outlines, minimal cel shading, warm cream background (#FFF4E3), accent colors violet (#4536F2) and orange (#FF8A3D), cozy small apartment in Ho Chi Minh City, soft natural light, vertical 9:16 composition, no text, no letters, no watermark.",
+    "MEO": "a chubby orange tabby cat with a round face, half-closed lazy eyes, a small white patch on the chest, short thick tail",
+    "MINH": "a 24-year-old Vietnamese man, light blue button-up shirt, thin round glasses, neat side-parted black hair, slim build",
+    "LINH": "a 25-year-old Vietnamese woman, shoulder-length black bob, oversized violet hoodie, white over-ear headphones",
+    "HA": "a 23-year-old Vietnamese woman, high black ponytail, mustard-yellow apron over a white t-shirt",
+    "TUAN": "a 22-year-old Vietnamese man, green t-shirt, black baseball cap worn backwards, grey backpack, big grin",
+    "CO_SAU": "a Vietnamese woman in her 50s, floral ao ba ba blouse, hair in a low bun, reading glasses on a chain"
+  },
+  "token_addenda": {
+    "_note": "Added 2026-11-13 after test (b): without them Grok drew Mèo Cam upright in a hoodie and drifted to a painterly look; the full-bleed line stops scenes floating as framed vignettes on cream.",
+    "STYLE": "Flat solid colors only, no paint texture, no gradients, no film grain. Full-bleed scene that fills the whole frame edge to edge, no border, no margin, not a picture inside a picture.",
+    "MEO": "a real four-legged house cat with natural cat anatomy, wearing no clothes"
+  },
+
+  "characters": {
+    "sheet_prompt": "[STYLE] Character reference sheet of [{KEY}]: front view, three-quarter view, side view and back view, plus four facial expressions (smile, worried, embarrassed, angry). Plain cream background, evenly spaced, identical outfit in every view.",
+    "sheet_prompt_overrides": {
+      "MEO": "[STYLE] Character reference sheet of [MEO]: front view, three-quarter view, side view and back view standing on all four legs, plus four facial expressions (lazy, curious, annoyed, sleepy). Plain cream background, evenly spaced, same fur pattern and markings in every view, no clothes, no accessories."
+    },
+    "sheet_aspect_ratio": "16:9",
+    "sheet_candidates": 2
+  },
+
+  "voice": {
+    "_note": "2026-11-15, user choice: xAI 'helios' (Northern, correct tones) converted to ElevenLabs 'Adam - Dominant, Firm' with the Voice Changer; captions from helios' character timestamps; tempo after conversion is free to change. Commercial licence only for audio made on a paid ElevenLabs plan.",
+    "language": "vi",
+    "gap_s": 0.3,
+    "lead_in_s": 0.2,
+    "tts": {
+      "provider": "xai",
+      "voice": "helios",
+      "speed": 1.1,
+      "tag_map": {"[chuckles]": "[chuckle]", "[sighs]": "[sigh]", "[laughs]": "[laugh]"}
+    },
+    "convert": {
+      "provider": "elevenlabs",
+      "voice_name": "Adam - Dominant, Firm",
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "model": "eleven_multilingual_sts_v2",
+      "stability": 0.5,
+      "similarity": 0.75
+    },
+    "tempo": 1.1,
+    "check": {"enabled": true, "passes": 2, "watch_words": []},
+    "dialect": {
+      "_note": "Narrator speaks Northern Vietnamese. Gate 1 warns when a VO segment uses one of these Southern words (key) and suggests the Northern one. Character catchphrases are part of the VO text, so expect warnings on quoted lines.",
+      "name": "northern",
+      "avoid": {"tui": "tôi", "vô": "vào", "coi": "xem", "nha": "nhé", "mấy người": "mọi người / các bạn", "xài": "dùng",
+                "lẻ": "linh (đọc số: ba linh hai)", "trễ": "chậm / muộn", "hông": "không", "dzô": "vào"}
+    }
+  },
+
+  "image": {"provider": "xai", "model": "grok-imagine-image-2.0", "candidates": 2, "resolution": "1k", "aspect_ratio": "9:16"},
+  "vision": {"provider": "xai", "model": "grok-4.7"},
+  "stt": {"provider": "xai"},
+  "llm": {"provider": "xai", "model": "grok-4.7"},
+
+  "video": {
+    "provider": "xai",
+    "model": "grok-imagine-video-1.5-lite",
+    "resolution": "720p",
+    "mode": "i2v",
+    "prompt_suffix": "camera mostly static, keep the art style unchanged",
+    "min_duration": 2,
+    "parallel": 4,
+    "reuse_shortfall_s": 3.0,
+    "qa": true,
+    "qa_fail_severity": 5,
+    "qa_retry": 1,
+    "repair_line": "Hands keep holding the objects they already hold the whole time; nothing floats in the air; no new hand gestures."
+  },
+
+  "look": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "colors": {"cream": "#FFF4E3", "violet": "#4536F2", "orange": "#FF8A3D", "red": "#E5484D", "ink": "#101016", "white": "#FFFFFF"},
+    "accent": "violet",
+    "fonts": {"caption": "BeVietnamPro-Bold.ttf", "number": "BeVietnamPro-ExtraBold.ttf", "label": "BeVietnamPro-ExtraBold.ttf",
+              "small": "BeVietnamPro-SemiBold.ttf"},
+    "music": null,
+    "music_db_below_voice": 20,
+    "twist_pause_s": 0.5,
+    "sfx_ding": true,
+    "loudness_lufs": -16
+  },
+
+  "captions": {"max_chars": 28, "max_words": 7, "replace": {}},
+
+  "cards": {
+    "so_meo": {"renderer": "ledger", "footer": "Mèo Cam ghi lại giùm", "title_color": "violet", "stripe": "orange"},
+    "end": {"renderer": "end"}
+  },
+
+  "qa": {"style_desc": "flat 2D animated series", "style_check": "flat 2D vector, thick outlines, flat colors with no paint texture",
+         "final": {"duration_s": [45, 120]}},
+
+  "gates": {"list": ["script", "images", "final"], "strict": false},
+
+  "budget": {"max_usd": 8.0, "max_credits": 2500},
+
+  "writer": {
+    "premise": "Narrator: Mèo Cam, a lazy orange cat who has watched 27 groups of roommates in room 302 of a shared flat in Ho Chi Minh City. Each episode is one money-and-friendship conflict between roommates, told in about 75-90 seconds, ending with a question to the viewers and a 'Sổ Mèo' card.",
+    "rules": ["Narrator speaks Northern Vietnamese: tôi, vào, xem, nhé, mọi người / các bạn, dùng; room number read as 'ba linh hai'.",
+              "Character catchphrases on screen can keep their own voice.",
+              "One light delivery tag ([chuckle], [giggle], <emphasis>…</emphasis>) on comment lines only, never on the twist."],
+    "max_segments": 14
+  },
+
+  "publish": {
+    "provider": "tiktok",
+    "account": "meocam",
+    "auto": true,
+    "caption_template": "{caption}\n{hashtags}\n{disclaimer}",
+    "hashtags": ["#phong302", "#sinhvien", "#oghep", "#xuhuong"],
+    "disclaimer": "Chuyện dựa vào ngoài đời thật, con số minh hoạ. Hình ảnh và giọng đọc do AI tạo.",
+    "labels": {"aigc": true, "require_aigc": true, "brand_organic": true, "brand_content": false},
+    "interactions": {"comment": true, "duet": false, "stitch": false},
+    "_schedule_note": "From tiktok-ra-mat/san-sang-dang/LICH-DANG.md (19/11): Mon/Wed/Fri 12:00; a switch to 19:30 is waiting for the user's decision. The TikTok API takes a cover *frame* (video_cover_timestamp_ms), not a separate cover image: set publish.cover_at_s per episode to the frame of the approved cover.",
+    "schedule": {"days": ["mon", "wed", "fri"], "time": "12:00", "tz": "Asia/Ho_Chi_Minh"},
+    "cover_at_s": 0.5,
+    "max_posts_per_day": 2,
+    "checklist": [
+      "Nhân vật AI không chứng thực sản phẩm (Luật Quảng cáo 75/2025/QH15).",
+      "Ghim bình luận câu hỏi của tập ngay sau khi bài lên.",
+      "Báo session Vận hành kênh trước khi để factory đăng Phòng 302, để hai bên không cùng đăng một tập."
+    ]
+  },
+
+  "api_limits": {}
+}
